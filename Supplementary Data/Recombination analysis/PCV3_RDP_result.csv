@@ -1,0 +1,22 @@
+Event#,Sequence,Designation, ConsensusConsensus,Parsimony O,Conflict,SubPhPr,TreeSubDist,OuCheck,TreeSubPhPr,TreePhPr,PhPr,TrpScore,dMax(VisRD),DistRank,O:E,SubDist,Parsimony I,SetDistT,SetDistP,O:E Dist
+1,MZ851986.1_Porcine_circovirus_3_strain_PCV3/CN/HN-2017_complete_genome,Recombinant,14.47916246,20,10,10,0,5,0,0,8,8,6.814200319,0,2,1,20,2.5,0,15
+1,MG372488.1_Porcine_circovirus_3_strain_PCV3/CN/Hunan/2/2006_complete_genome,MajorParent,10.6046215,10,10,5,0,5,0,0,4,4,5.316026424,1.36E-02,0,2,20,5,5,20
+1,MG372487.1_Porcine_circovirus_3_strain_PCV3/CN/Hunan/2/2013_complete_genome,MinorParent,4.916216038,0,0,0,0,5,0,0,0,0,7.869773257,3.913043478,4,0,0,0,0,0
+2,MH184535.1_Porcine_circovirus_3_isolate_HeNMJ-1_complete_genome,Recombinant,13.61888283,20,10,5,5,5,8,18,4,4,7.955437273,0,4,0,20,0,0,0
+2,MT649921.1_Porcine_circovirus_3_isolate_CH/SXDL/2019_complete_sequence,MajorParent,11.57756826,20,10,10,0,5,0,0,8,8,6.327831526,0,4,1,20,2.5,0,0
+2,MG372488.1_Porcine_circovirus_3_strain_PCV3/CN/Hunan/2/2006_complete_genome,MinorParent,4.803548908,0,0,0,10,5,4,14,0,0,5.716731201,4.87109905,4,2,0,5,5,0
+3,MZ851986.1_Porcine_circovirus_3_strain_PCV3/CN/HN-2017_complete_genome,Recombinant,15.51362419,20,10,0,5,5,8,18,0,0,7.367553961,5.79375848,4,2,20,5,5,0
+3,MN848603.1_Porcine_circovirus_3_strain_PCV3/CN/QH/4/2019_complete_genome,MajorParent,5.117640829,0,10,5,0,5,0,0,8,8,6.026420647,3.69063772,4,0,0,0,0,0
+3,MT582239.1_Porcine_circovirus_isolate_CH/SXXP/2017_complete_genome,MinorParent,9.368734976,10,0,10,10,5,4,14,4,4,6.606025392,0,4,1,10,2.5,0,0
+5,MT649921.1_Porcine_circovirus_3_isolate_CH/SXDL/2019_complete_sequence,Recombinant,12.38746689,20,0,5,10,5,4,14,4,0,6.902103477,0,4,0,20,2.5,0,0
+5,MT228695.1_UNVERIFIED:_Porcine_circovirus_3_strain_PCV3-CN-Xinjiang-A1-2019_complete_genome,MajorParent,10.92139131,10,0,10,0,5,0,0,8,8,6.069907305,0,4,1,20,0,5,0
+5,MT582241.1_Porcine_circovirus_isolate_CH/SXZC/2017_complete_genome,MinorParent,6.691141798,0,10,0,5,5,8,18,0,4,7.027989217,8.672086721,4,2,0,5,0,0
+8,MN848597.1_Porcine_circovirus_3_strain_PCV3/CN/QH/2/2019_complete_genome,Recombinant,18.57331395,20,10,10,0,5,0,0,0,0,6.765211416,4.620596206,4,2,20,5,0,0
+8,MT582241.1_Porcine_circovirus_isolate_CH/SXZC/2017_complete_genome,MajorParent,11.42668605,10,0,5,0,5,0,0,8,8,6.42652313,0,4,0,10,0,0,0
+8,MT582239.1_Porcine_circovirus_isolate_CH/SXXP/2017_complete_genome,MinorParent,0,0,5,0,0,5,0,0,4,4,6.808265454,0,4,1,0,2.5,0,0
+16,MT582239.1_Porcine_circovirus_isolate_CH/SXXP/2017_complete_genome,Recombinant,17.44869526,0,10,10,0,10,4,14,8,8,7.07827007,9.023066486,4,2,0,5,5,20
+16,MT228695.1_UNVERIFIED:_Porcine_circovirus_3_strain_PCV3-CN-Xinjiang-A1-2019_complete_genome,MajorParent,12.55130474,10,10,0,10,0,8,18,0,4,6.832987113,0,0,1,0,2.5,0,0
+16,MT582241.1_Porcine_circovirus_isolate_CH/SXZC/2017_complete_genome,MinorParent,0,20,0,5,5,0,0,0,4,0,6.088742818,2.388059701,2,0,20,0,0,15
+19,MN848595.1_Porcine_circovirus_3_strain_PCV3/CN/SC/2/2019_complete_genome,Recombinant,16.60218435,20,1,5,10,10,4,14,4,8,8.172389555,0.447761194,4,2,20,5,5,15
+19,MN848607.1_Porcine_circovirus_3_strain_PCV3/CN/GS/8/2019_complete_genome,MajorParent,10.16748947,20,1,10,5,0,0,0,8,4,5.716767062,0,2,1,20,2.5,0,20
+19,MT582240.1_Porcine_circovirus_isolate_CH/SXXY/2019_complete_genome,MinorParent,3.230326184,0,1,0,0,0,8,18,0,0,6.110843384,0,0,0,0,0,0,0
